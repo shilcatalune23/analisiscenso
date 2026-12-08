@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#070C16">
+  <title>Censo 2022 · Cobertura de salud y territorio | Catamarca</title>
+  <meta name="description" content="Tablero con datos del Censo 2022: cobertura de salud en Catamarca y en el país, sexo registrado al nacer y la población de los 16 departamentos.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230F3460'/%3E%3Cpath d='M20 72V48M40 72V30M60 72V40M80 72V22' stroke='%23F6F4EF' stroke-width='10' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/estilos.css?v=9">
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor cabecera-fila">
+      <a class="marca" href="#arriba" aria-label="Ir al inicio del tablero">
+        <span class="marca-punto" aria-hidden="true"></span>
+        <span class="marca-texto">Censo 2022<small>Catamarca</small></span>
+      </a>
+      <nav class="nav" aria-label="Secciones del tablero">
+        <a href="#salud">Salud y sexo</a>
+        <a href="#departamentos">Departamentos</a>
+      </nav>
+      <button class="boton boton-fantasma" id="btnImprimir" type="button" title="Imprimir o guardar como PDF">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v7H6z"/></svg>
+        Imprimir
+      </button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <div id="arriba"></div>
+
+    <!-- ============ PORTADA ============ -->
+    <section class="portada">
+      <div class="contenedor">
+        <p class="etiqueta"><span class="punto-vivo" aria-hidden="true"></span>Resultados definitivos · INDEC 2022</p>
+        <h1>Cobertura de salud y <span class="degradado">territorio</span></h1>
+        <p class="bajada">
+          Cómo se cubre la salud en Catamarca y en el total del país, cómo se
+          reparte el sexo registrado al nacer y cuánta población tiene cada uno
+          de los 16 departamentos de la provincia.
+        </p>
+        <ul class="fichas" aria-label="Alcance del tablero">
+          <li><strong>3</strong>gráficos</li>
+          <li><strong>2</strong>jurisdicciones</li>
+          <li><strong>16</strong>departamentos</li>
+          <li><strong>2022</strong>censo nacional</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ INDICADORES ============ -->
+    <section class="seccion indicadores" aria-labelledby="titulo-indicadores">
+      <div class="contenedor">
+        <h2 id="titulo-indicadores" class="oculto">Indicadores principales</h2>
+        <div class="grilla-kpi">
+          <article class="kpi kpi--teal">
+            <p class="kpi-etiqueta">Población de Catamarca</p>
+            <p class="kpi-valor"><span class="contador" data-valor="429562" data-decimales="0">0</span></p>
+            <p class="kpi-pie">Total provincial, año 2022</p>
+          </article>
+          <article class="kpi kpi--ambar">
+            <p class="kpi-etiqueta">Crecimiento 2010–2022</p>
+            <p class="kpi-valor"><span class="contador" data-valor="16.8" data-decimales="1">0</span><span class="kpi-unidad">%</span></p>
+            <p class="kpi-pie">+61.734 personas en 12 años</p>
+          </article>
+          <article class="kpi kpi--coral">
+            <p class="kpi-etiqueta">Sin cobertura de salud</p>
+            <p class="kpi-valor"><span class="contador" data-valor="40.7" data-decimales="1">0</span><span class="kpi-unidad">%</span></p>
+            <p class="kpi-pie"><span class="marca-arriba">▲ 4,9 pp</span> sobre el país (35,8 %)</p>
+          </article>
+          <article class="kpi kpi--violeta">
+            <p class="kpi-etiqueta">Obra social o prepaga</p>
+            <p class="kpi-valor"><span class="contador" data-valor="56.5" data-decimales="1">0</span><span class="kpi-unidad">%</span></p>
+            <p class="kpi-pie">4,4 pp menos que el total del país</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SALUD Y SEXO ============ -->
+    <section class="seccion" id="salud" aria-labelledby="titulo-salud">
+      <div class="contenedor">
+        <div class="seccion-encabezado">
+          <p class="numero-seccion">01</p>
+          <div>
+            <h2 id="titulo-salud">Salud y sexo</h2>
+            <p class="seccion-bajada">
+              La cobertura de salud se mide sobre la población en viviendas
+              particulares; el sexo registrado al nacer, sobre la población total.
+              Por eso los totales de cada bloque no coinciden exactamente.
+            </p>
+          </div>
+        </div>
+
+        <div class="grilla grilla--2">
+          <!-- Dona Catamarca -->
+          <article class="tarjeta">
+            <header class="tarjeta-cabecera">
+              <h3>Cobertura de salud en Catamarca</h3>
+              <p class="tarjeta-nota">427.625 personas en viviendas particulares</p>
+            </header>
+            <div class="grafico grafico--dona">
+              <canvas id="donaCatamarca" role="img" aria-label="Gráfico de dona: en Catamarca, 56,5 % tiene obra social o prepaga, 2,8 % programas estatales y 40,7 % no tiene cobertura."></canvas>
+            </div>
+            <ul class="leyenda" id="leyendaCatamarca"></ul>
+            <details class="tabla-datos">
+              <summary>Ver los datos</summary>
+              <div class="tabla-scroll" id="tablaCoberturaCat"></div>
+            </details>
+          </article>
+
+          <!-- Dona Argentina -->
+          <article class="tarjeta">
+            <header class="tarjeta-cabecera">
+              <h3>Cobertura de salud en Argentina</h3>
+              <p class="tarjeta-nota">45.618.787 personas en viviendas particulares</p>
+            </header>
+            <div class="grafico grafico--dona">
+              <canvas id="donaArgentina" role="img" aria-label="Gráfico de dona: en Argentina, 60,9 % tiene obra social o prepaga, 3,3 % programas estatales y 35,8 % no tiene cobertura."></canvas>
+            </div>
+            <ul class="leyenda" id="leyendaArgentina"></ul>
+            <details class="tabla-datos">
+              <summary>Ver los datos</summary>
+              <div class="tabla-scroll" id="tablaCoberturaArg"></div>
+            </details>
+          </article>
+        </div>
+
+        <article class="tarjeta tarjeta--sexo">
+          <header class="tarjeta-cabecera">
+            <h3>Sexo registrado al nacer</h3>
+            <p class="tarjeta-nota">Catamarca · 429.562 personas</p>
+          </header>
+          <div class="sexo-grilla">
+            <div class="dato-sexo" id="datoMujeres">
+              <span class="dato-sexo-nombre">Mujeres</span>
+              <span class="dato-sexo-valor" id="sexoMujeres">—</span>
+              <span class="dato-sexo-porc" id="sexoMujeresPorc"></span>
+            </div>
+            <div class="dato-sexo" id="datoVarones">
+              <span class="dato-sexo-nombre">Varones</span>
+              <span class="dato-sexo-valor" id="sexoVarones">—</span>
+              <span class="dato-sexo-porc" id="sexoVaronesPorc"></span>
+            </div>
+          </div>
+          <p class="lectura">
+            <strong>Lectura:</strong> la diferencia entre mujeres y varones es de
+            apenas <strong>8.634 personas</strong> (2,0 puntos porcentuales).
+          </p>
+          <details class="tabla-datos">
+            <summary>Ver los datos</summary>
+            <div class="tabla-scroll" id="tablaSexo"></div>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ DEPARTAMENTOS ============ -->
+    <section class="seccion seccion--alterna" id="departamentos" aria-labelledby="titulo-departamentos">
+      <div class="contenedor">
+        <div class="seccion-encabezado">
+          <p class="numero-seccion">02</p>
+          <div>
+            <h2 id="titulo-departamentos">Los 16 departamentos</h2>
+            <p class="seccion-bajada">
+              Cuánta población tiene cada departamento en 2022, de mayor a menor.
+              Capital concentra el 43,5 % de la población provincial; el resto se
+              reparte entre departamentos mucho más pequeños.
+            </p>
+          </div>
+        </div>
+
+        <article class="tarjeta">
+          <header class="tarjeta-cabecera">
+            <h3>Población por departamento</h3>
+            <p class="tarjeta-nota">Personas en 2022 · los 16 departamentos · fuente INDEC</p>
+          </header>
+          <div class="grafico grafico--barras">
+            <canvas id="barrasDeptos" role="img" aria-label="Gráfico de barras con la población 2022 de los 16 departamentos de Catamarca: Capital 186.947, Valle Viejo 34.029, Belén 30.569, Santa María 26.929, La Paz 26.370, Tinogasta 25.395, Capayán 19.885, Andalgalá 19.678, Fray Mamerto Esquiú 14.625, Santa Rosa 13.322, Pomán 12.260, Ambato 5.129, Paclín 4.725, El Alto 4.375, Ancasti 3.302 y Antofagasta de la Sierra 2.022."></canvas>
+          </div>
+          <p class="lectura">
+            <strong>Lectura:</strong> Capital reúne el 43,5 % de la población
+            provincial (186.947 personas); los cuatro departamentos más poblados
+            concentran casi dos tercios del total y diez no llegan a 20.000
+            habitantes.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-fila">
+      <div>
+        <p class="pie-titulo">Fuente de los datos</p>
+        <p>
+          INDEC, <em>Censo Nacional de Población, Hogares y Viviendas 2022.
+          Resultados definitivos</em>.
+          <a href="https://censo.gob.ar/index.php/datos_definitivos/" target="_blank" rel="noopener">censo.gob.ar</a>
+        </p>
+      </div>
+      <div class="pie-meta">
+        <p>Tablero de la Clase 08 · Paso 38</p>
+        <p>HTML, CSS y Chart.js · funciona sin conexión</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="vendor/chart.umd.min.js"></script>
+  <script src="js/paleta.js?v=9"></script>
+  <script src="js/datos.js?v=9"></script>
+  <script src="js/tablero.js?v=9"></script>
+</body>
+</html>
+
