@@ -61,6 +61,7 @@ de cobertura y el total de sexo. Control: la suma de los 16 departamentos de
 | 06/12/2026 | **Barras:** la tabla de los 16 departamentos se reemplazó por un gráfico de barras horizontales de población 2022, con degradé violeta → rosa, valores al final y crecimiento en el globo de ayuda. Se borró la nota del pie. |
 | 06/12/2026 | **Paleta nueva y Capital destacada:** se aplicaron los tres tonos de la muestra (`#22404B` petróleo, `#373741` grafito, `#632D47` vino). Capital va en vino (nombre en rosa claro y valor en negrita) y el resto de las barras en petróleo. |
 | 06/12/2026 | **Barras verticales:** el gráfico de departamentos pasó de barras horizontales a verticales, con el valor arriba de cada barra y los nombres girados según el ancho disponible (90° en celular). Se ajustaron las alturas del canvas y la impresión a 120 mm. |
+| 08/12/2026 | **GitHub:** el contenido de la carpeta se publicó en la raíz de <https://github.com/shilcatalune23/analisiscenso>, rama `main`, commit `a7c26b9`. |
 
 ## Verificación
 
@@ -91,9 +92,18 @@ de cobertura y el total de sexo. Control: la suma de los 16 departamentos de
   cabecera fija (85 px en escritorio, 109 px en celular).
 - Sin texto en el pie sobre las hojas usadas: se borró por pedido del usuario.
 
+## Publicación
+
+- Repositorio: <https://github.com/shilcatalune23/analisiscenso> (público).
+- El contenido de esta carpeta está en la **raíz** del repositorio, rama `main`.
+- Primer push: commit `a7c26b9` del 08/12/2026, 10 archivos
+  (`eed1982..a7c26b9`).
+- GitHub Pages: **no activado**; por ahora el tablero se abre con doble clic o
+  con un servidor local.
+
 ## Pendientes
 
-- Confirmar si se publica en un servidor o repositorio (hoy se abre con doble
-  clic desde la carpeta).
+- Activar GitHub Pages si se quiere una URL para abrir el tablero desde el
+  navegador.
 - Si se quiere otro tono, se cambia solo en `js/paleta.js`.
 - El original de la planilla sigue intacto en `Downloads`.

@@ -18,6 +18,9 @@ python -m http.server 8765 --directory "C:\IAGenerativa\tablero_censo2022"
 
 y abrir <http://127.0.0.1:8765/>.
 
+También está en GitHub, con el contenido en la raíz:
+<https://github.com/shilcatalune23/analisiscenso>.
+
 ## Qué incluye
 
 | Bloque | Hoja del XLSX | Contenido |

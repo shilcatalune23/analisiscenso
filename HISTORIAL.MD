@@ -6,6 +6,29 @@ departamentos de Catamarca). Dos donas y un gráfico de barras.
 
 ---
 
+## 08/12/2026 — Publicado en GitHub
+
+### Pedido
+- Subir la carpeta `tablero_censo2022` al repositorio
+  <https://github.com/shilcatalune23/analisiscenso>.
+
+### Hecho
+- Se clonó el repositorio y se copió **el contenido** de esta carpeta en la raíz
+  (`index.html`, `css/`, `js/`, `vendor/`, `datos_censo_2022.xlsx`, `README.md`,
+  `REGISTRO_tablero_censo2022.md` e `HISTORIAL.MD`), como se acordó.
+- El `README.md` del repositorio (que solo decía «# analisiscenso / Mis datos de
+  censo 2022») se reemplazó por el README del tablero.
+- Commit `a7c26b9` en la rama `main` y push verificado: 10 archivos,
+  `eed1982..a7c26b9`. El repositorio es público.
+- Antes de subir se quitaron de la carpeta los duplicados `- Copy` que aparecieron
+  al copiar; se comprobó que eran idénticos (SHA-256) a los originales.
+
+### Falta
+- GitHub Pages no está activado: el repositorio se ve en GitHub, pero
+  `index.html` todavía no tiene URL propia.
+
+---
+
 ## 06/12/2026 — Barras verticales
 
 ### Pedido
